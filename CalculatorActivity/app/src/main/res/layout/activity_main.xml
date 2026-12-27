@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#101820"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom|end"
+        android:padding="20dp"
+        android:text="0"
+        android:textColor="#FFFFFF"
+        android:textSize="42sp"
+        android:maxLines="2"/>
+
+    <GridLayout
+        android:id="@+id/gridCalculator"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:useDefaultMargins="true">
+
+        <Button
+            android:text="C"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="⌫"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="÷"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="×"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="7"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="8"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="9"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="-"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="4"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="5"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="6"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="+"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="1"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="2"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="3"
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="."
+            android:onClick="onButtonClick"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="0"
+            android:onClick="onButtonClick"
+            android:layout_columnSpan="2"
+            style="@style/CalcButton"/>
+
+        <Button
+            android:text="="
+            android:onClick="onButtonClick"
+            android:layout_columnSpan="2"
+            style="@style/CalcButton"/>
+
+    </GridLayout>
+
+</LinearLayout>
